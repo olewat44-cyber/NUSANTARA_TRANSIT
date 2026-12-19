@@ -1,0 +1,58 @@
+{
+  "id": "jabodetabek",
+  "name": "Jabodetabek",
+  "bounds": {
+    "minLat": -7.2,
+    "minLon": 105.9,
+    "maxLat": -5.5,
+    "maxLon": 108.1
+  },
+  "center": {
+    "lat": -6.25,
+    "lon": 106.85
+  },
+  "dataVersion": "1.0.0",
+  "processedAt": "2026-12-19T06:39:17.184Z",
+  "layers": {
+    "population": {
+      "file": "zones.json",
+      "featureCount": 184573
+    },
+    "elevation": {
+      "file": "terrain.json",
+      "featureCount": 147628
+    },
+    "roads": {
+      "file": "road.json",
+      "featureCount": 169981
+    },
+    "railways": {
+      "file": "railway.json",
+      "featureCount": 1519
+    },
+    "buildings": {
+      "file": "building.json",
+      "featureCount": 12000
+    },
+    "waterways": {
+      "file": "waterway.json",
+      "featureCount": 1605
+    },
+    "landuse": {
+      "file": "landuse.json",
+      "featureCount": 4545
+    },
+    "boundaries": {
+      "file": "boundary.json",
+      "featureCount": 22214
+    }
+  },
+  "metadata": {
+    "populationSource": "GHS-POP R2023A (EC JRC), epoch 2020, 3 arcsec WGS84",
+    "elevationSource": "Copernicus DEM GLO-30 Public, 1 arcsec WGS84, EGM2008",
+    "osmSource": "OpenStreetMap via Geofabrik (extract Jakarta, node-only untuk West Java & Banten)",
+    "dataVersion": "1.0.0",
+    "processedAt": "2026-12-19T06:39:17.184Z",
+    "crs": "EPSG:4326"
+  }
+}

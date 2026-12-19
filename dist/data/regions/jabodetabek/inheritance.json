@@ -1,0 +1,9 @@
+{
+  "type": "FeatureCollection",
+  "features": [],
+  "metadata": {
+    "layer": "inheritance-stations",
+    "featureCount": 0,
+    "sourceNote": "Belum ada stasiun warisan dari data OSM (node railway=station tidak tersedia dalam extract yang diproses)"
+  }
+}
